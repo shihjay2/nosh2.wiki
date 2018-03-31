@@ -5,4 +5,4 @@
 **Step 3:** In a command line,
 <code>sudo sh install.sh</code>
 
-Now, go to [post-installation procedures](https://github.com/shihjay2/nosh-cs/wiki/Post-Installation-Procedures).
+Now, go to [post-installation procedures](https://github.com/shihjay2/nosh2/wiki/Post-Installation-Procedures).
