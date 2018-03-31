@@ -1,6 +1,6 @@
 Now that you have installed NOSH for the first time, make sure you have a dedicated Gmail account and have a Client ID and Secret.  For more information about how to do this, [click here.](https://github.com/shihjay2/nosh-in-a-box/wiki/How-to-get-Gmail-to-work-with-NOSH)  Once the file `.google` is set, type in <code>http://localhost/nosh</code> in your server's web browser to start the NOSH customization process.  
 
-You will be presented with a page called "Welcome to the NOSH ChartingSystem Installation".  Fill out all the required fields and then press "Install NOSH ChartingSystem" to begin.  If installation is successful, you will be logged in as <code>admin</code> and you can begin [administering NOSH](https://github.com/shihjay2/nosh-cs/wiki/Administering-NOSH).
+You will be presented with a page called "Welcome to the NOSH ChartingSystem Installation".  Fill out all the required fields and then press "Install NOSH ChartingSystem" to begin.  If installation is successful, you will be logged in as <code>admin</code> and you can begin setting up NOSH.
 
 ### 1.  Why does the installation take so long after I press the button.  Is it dead?
 Depending on some systems, especially on older machines, installation can take some time as the installation procedure is creating database tables, loading and inserting data (especially the medications database which is very large), and configuring default values so that NOSH is functional from the first load.  Bottom line: don't worry about the wait.  It will be well worth it.
