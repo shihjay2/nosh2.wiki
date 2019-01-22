@@ -4,7 +4,7 @@ If you are installing using [NOSH in a Box](https://github.com/shihjay2/nosh-in-
 1. Apache web server (needs to be running during installation)<br>
 2. MySQL database.  Make sure you remember the root password.  This will be asked during the
 NOSH ChartingSystem installation. (needs to be running during installation)<br>
-3. PHP 7.1 and higher<br>
+3. PHP 7.18 and higher<br>
 4. The following PHP modules installed and enabled: <br>
 cli, curl, gd, imagick, imap, mbstring, mysql, pear, soap, ssh2, xml, zip<br>
 5. PERL<br>
